@@ -11,7 +11,7 @@ sns.set_theme(style="whitegrid")
 plt.rcParams.update({'font.size': 10, 'figure.titlesize': 12})
 
 # 1. ENGENHARIA DE DADOS & SIMULAÇÃO DE ALTA DIMENSÃO (HIGH-DIMENSIONAL)
-# =====================================================================
+
 print("--- 1. Iniciando Pipeline de Ingestão e Engenharia de Dados ---")
 np.random.seed(42)
 datas = pd.date_range(start="2022-01-01", end="2026-12-31", freq="D")
@@ -50,7 +50,7 @@ df_financeiro.dropna(inplace=True)
 print(f"Dataset estruturado com {df_financeiro.shape[0]} registros e {df_financeiro.shape[1]} features.\n")
 
 # 2. MODELAGEM PREDITIVA & TUNING (PREVISÃO DE ALTA PRECISÃO)
-# =====================================================================
+
 print("--- 2. Treinamento do Modelo de Machine Learning ---")
 X = df_financeiro.drop(columns=['Fluxo_Caixa_Real'])
 y = df_financeiro['Fluxo_Caixa_Real']
@@ -72,7 +72,7 @@ print(f" -> MAPE (Erro Percentual Médio Absoluto): {mape:.2%}")
 print(f" -> RMSE (Raiz do Erro Quadrático Médio): R$ {rmse:,.2f}\n")
 
 # 3. SIMULAÇÃO DE CENÁRIOS DE CRISE & STRESS TESTING
-# =====================================================================
+
 print("--- 3. Rodando Stress Testing (Cenário de Crise de Liquidez) ---")
 # Simulando um choque macroeconômico extremo: Juros disparam +40%, Câmbio estressa +30%
 X_stress = X_test.copy()
@@ -83,7 +83,7 @@ X_stress['Volatilidade_Movel_30D'] = X_stress['Volatilidade_Movel_30D'] * 1.50 #
 previsoes_crise = modelo_risco.predict(X_stress)
 
 # 4. INTELIGÊNCIA DE NEGÓCIOS & KPIs DE LIQUIDEZ (BI)
-# =====================================================================
+
 print("--- 4. Calculando Métricas de BI e Geração de Insights ---")
 df_resultados = pd.DataFrame({
     'Real': y_test,
@@ -103,7 +103,7 @@ print(f" -> Dias sob Risco de Liquidez (Cenário de Crise): {dias_abaixo_limite_
 print(f" -> Exposição Máxima ao Risco Adicional (Stress): R$ {perda_maxima_projetada:,.2f}\n")
 
 # 5. DATA STORYTELLING (VISUALIZAÇÃO DE RESULTADOS EXECUTIVOS)
-# =====================================================================
+
 print("--- 5. Gerando Visualização Estratégica para Stakeholders ---")
 # Criando um gráfico corporativo de duas séries temporais para análise de crossover
 plt.figure(figsize=(12, 6))
