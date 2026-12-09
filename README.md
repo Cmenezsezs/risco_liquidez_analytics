@@ -109,4 +109,11 @@ O ganho é uma saída medida pelo código, não uma premissa. Neste experimento 
 ## Stack
  
 Python · Pandas · NumPy · SciPy · Scikit-Learn · Statsmodels · Arch (GARCH) · SQL (SQLite) · Matplotlib · Seaborn
+
+## 📄 Licença
+
+Este projeto está licenciado sob a **Apache License 2.0** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+Copyright © 2026 [Clemerson O. S. Menezes.]
+
  
