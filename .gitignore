@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Caches de ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dados e credenciais (nunca versionar)
+.env
+*.db
+*.sqlite
+*.sqlite3
+data/
+*.csv
+*.xlsx
+
+# Saídas geradas (exceto a figura usada no README)
+*.png
+!relatorio_risco_liquidez.png
