@@ -4,7 +4,7 @@ Pipeline em Python que combina **econometria**, **machine learning** e **gestão
  
 > **Projeto demonstrativo com dados sintéticos.** Todos os dados são gerados por uma simulação com processo gerador conhecido (semente fixa). Nenhum dado real de empresa é usado, e os números abaixo mostram que o método funciona, **não** o desempenho que ele teria em dados reais.
  
-![Relatório executivo](/Cmenezsezs/risco_liquidez_analytics/blob/main/notebooks/relatorio_risco_liquidez.png)
+![Relatório executivo](notebooks/relatorio_risco_liquidez.png)
  
 ---
  
